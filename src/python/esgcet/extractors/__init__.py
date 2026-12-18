@@ -1,1 +1,0 @@
-import esgcet.extractors.esg_xnet as esg_xnet

@@ -1,0 +1,359 @@
+
+
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" data-content_root="./">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>esgpublish &mdash; Project name not set 6.0.0a documentation</title>
+      <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=b86133f3" />
+      <link rel="stylesheet" type="text/css" href="_static/css/theme.css?v=9edc463e" />
+
+  
+      <script src="_static/jquery.js?v=5d32c60e"></script>
+      <script src="_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="_static/documentation_options.js?v=c98ff81c"></script>
+      <script src="_static/doctools.js?v=fd6eb6e6"></script>
+      <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="genindex.html" />
+    <link rel="search" title="Search" href="search.html" />
+    <link rel="next" title="esgadd" href="esgadd.html" />
+    <link rel="prev" title="esglogin" href="esglogin.html" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+          
+          
+          <a href="index.html" class="icon icon-home">
+            Project name not set
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="intro.html">Publisher Introduction</a></li>
+<li class="toctree-l1"><a class="reference internal" href="whatsnew.html">Release Notes</a></li>
+<li class="toctree-l1"><a class="reference internal" href="install.html">Installation</a></li>
+<li class="toctree-l1"><a class="reference internal" href="autocurator.html">Autocurator</a></li>
+<li class="toctree-l1"><a class="reference internal" href="cmor.html">CMOR Table input</a></li>
+<li class="toctree-l1"><a class="reference internal" href="configuration.html">Configuration Files</a></li>
+<li class="toctree-l1"><a class="reference internal" href="esglogin.html">esglogin</a></li>
+<li class="toctree-l1 current"><a class="current reference internal" href="#">esgpublish</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="#usage">Usage</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#fast-metadata-only-scanning">Fast Metadata-Only Scanning</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#dry-run-mode">Dry Run Mode</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#saving-stac-items">Saving STAC Items</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#dataset-size-considerations">Dataset Size Considerations</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#maximum-recommended-file-count">Maximum Recommended File Count</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="#kerchunk-and-virtualizarr-aggregation-generation">Kerchunk and VirtualiZarr Aggregation Generation</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#what-are-kerchunk-and-virtualizarr">What are Kerchunk and VirtualiZarr?</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#configuration">Configuration</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#example-configuration">Example Configuration</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#id1">Usage</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#adding-pre-generated-references">Adding Pre-Generated References</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="#archiving-info">Archiving Info</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="esgadd.html">esgadd</a></li>
+<li class="toctree-l1"><a class="reference internal" href="esgpidcitepub.html">esgpidcitepub</a></li>
+<li class="toctree-l1"><a class="reference internal" href="esgunpublish.html">esgunpublish</a></li>
+<li class="toctree-l1"><a class="reference internal" href="notebooks.html">Jupyter Notebooks</a></li>
+<li class="toctree-l1"><a class="reference internal" href="troubleshooting.html">Troubleshooting &amp; Tips</a></li>
+<li class="toctree-l1"><a class="reference internal" href="contributing.html">Contributing</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="index.html">Project name not set</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="index.html" class="icon icon-home" aria-label="Home"></a></li>
+      <li class="breadcrumb-item active">esgpublish</li>
+      <li class="wy-breadcrumbs-aside">
+            <a href="_sources/esgpublish.rst.txt" rel="nofollow"> View page source</a>
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="esgpublish">
+<h1>esgpublish<a class="headerlink" href="#esgpublish" title="Link to this heading"></a></h1>
+<p>The <code class="docutils literal notranslate"><span class="pre">esgpublish</span></code> command publishes a record from start to finish using the mapfile(s) passed to it. On success, it will display a success message in the output of the last two steps.
+If an error occurs, a helpful statement will be printed explaining which step went wrong and why.</p>
+<section id="usage">
+<h2>Usage<a class="headerlink" href="#usage" title="Link to this heading"></a></h2>
+<p><code class="docutils literal notranslate"><span class="pre">esgpublish</span></code> is used with the following syntax:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">esgpublish</span> <span class="o">--</span><span class="nb">map</span> <span class="o">&lt;</span><span class="n">mapfile</span><span class="o">&gt;</span> <span class="o">--</span><span class="n">config</span> <span class="o">&lt;</span><span class="n">configfile</span><span class="o">&gt;</span>
+</pre></div>
+</div>
+<p>The mapfile (<code class="docutils literal notranslate"><span class="pre">--map</span></code>) is the only argument that is truly <em>required</em> as others are typically supplied through the config file, which itself can either be an argument or sourced from the environment.
+You can also use <code class="docutils literal notranslate"><span class="pre">--help</span></code> to see all available options:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span>$ esgpublish --help
+</pre></div>
+</div>
+<p>This command can handle a singular mapfile passed to it, a file containing a list of mapfiles (with full paths), a directory of mapfiles, or a directory of lists of mapfiles.
+You do not need to specify how you are passing mapfiles, but all of them must be for the same project in order for them to be published with the correct metadata.</p>
+<p>If optional command line arguments are used, they will override anything set in the config file.
+NOTE: If, in your config file, you have specified a directory for <code class="docutils literal notranslate"><span class="pre">autocurator</span></code> rather than the default command, ie you are using a different <code class="docutils literal notranslate"><span class="pre">autocurator</span></code> than the one installed using conda, you must run the following command prior to running <code class="docutils literal notranslate"><span class="pre">esgpublish</span></code>:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span>export LD_LIBRARY_PATH=$CONDA_PREFIX/lib
+</pre></div>
+</div>
+<p>If you do not run this and are not using the conda installed <code class="docutils literal notranslate"><span class="pre">autocurator</span></code>, the program will not work.</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>Using the <code class="docutils literal notranslate"><span class="pre">--xarray</span></code> argument will override <code class="docutils literal notranslate"><span class="pre">autocurator</span></code> whether specified in the config file or the <code class="docutils literal notranslate"><span class="pre">--autocurator</span></code> argument.</p>
+</div>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>Please do not attempt to run <cite>esg-publisher</cite> commands with a legacy esg.ini file using the <code class="docutils literal notranslate"><span class="pre">-i</span></code> argumement.   You will need to migrate the config using <span class="xref std std-ref">migrate</span>.</p>
+</div>
+</section>
+<section id="fast-metadata-only-scanning">
+<span id="no-xarray-option"></span><h2>Fast Metadata-Only Scanning<a class="headerlink" href="#fast-metadata-only-scanning" title="Link to this heading"></a></h2>
+<p>The <code class="docutils literal notranslate"><span class="pre">--no-xarray</span></code> flag enables fast, metadata-only NetCDF4 dataset scanning that bypasses Xarray. This is useful when:</p>
+<ul class="simple">
+<li><p>You have large datasets and only need metadata (no data variable inspection)</p></li>
+<li><p>Faster scan times are critical</p></li>
+<li><p>Full Xarray/Dask graph construction is unnecessary</p></li>
+</ul>
+<p>Usage:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">esgpublish</span> <span class="o">--</span><span class="nb">map</span> <span class="o">&lt;</span><span class="n">mapfile</span><span class="o">&gt;</span> <span class="o">--</span><span class="n">no</span><span class="o">-</span><span class="n">xarray</span>
+</pre></div>
+</div>
+<p>This mode uses <code class="docutils literal notranslate"><span class="pre">netCDF4</span></code> library directly to read only global attributes and coordinate variables, avoiding the overhead of constructing a complete Dask graph. Note that some metadata fields may be incomplete compared to full Xarray scanning.</p>
+</section>
+<section id="dry-run-mode">
+<span id="dry-run-option"></span><h2>Dry Run Mode<a class="headerlink" href="#dry-run-mode" title="Link to this heading"></a></h2>
+<p>The <code class="docutils literal notranslate"><span class="pre">--dry-run</span></code> flag performs a complete scan and metadata extraction without actually publishing to any index APIs. This is useful for:</p>
+<ul class="simple">
+<li><p>Testing publication workflows</p></li>
+<li><p>Validating data structure and DRS compliance</p></li>
+<li><p>Debugging metadata extraction issues</p></li>
+<li><p>Previewing what would be published</p></li>
+</ul>
+<p>Usage:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">esgpublish</span> <span class="o">--</span><span class="nb">map</span> <span class="o">&lt;</span><span class="n">mapfile</span><span class="o">&gt;</span> <span class="o">--</span><span class="n">dry</span><span class="o">-</span><span class="n">run</span>
+</pre></div>
+</div>
+<p>In dry run mode, all scanning and record generation occurs normally, but no records are sent to STAC, Solr, or Globus indexes.</p>
+</section>
+<section id="saving-stac-items">
+<span id="save-stac-option"></span><h2>Saving STAC Items<a class="headerlink" href="#saving-stac-items" title="Link to this heading"></a></h2>
+<p>The <code class="docutils literal notranslate"><span class="pre">--save-stac</span></code> flag saves generated STAC items to the current working directory as JSON files named <code class="docutils literal notranslate"><span class="pre">&lt;dataset-id&gt;.json</span></code>. This is useful for:</p>
+<ul class="simple">
+<li><p>Validating STAC item structure before publishing</p></li>
+<li><p>Debugging STAC conversion errors</p></li>
+<li><p>Archiving STAC items for external use</p></li>
+<li><p>Testing STAC item generation</p></li>
+</ul>
+<p>Usage:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">esgpublish</span> <span class="o">--</span><span class="nb">map</span> <span class="o">&lt;</span><span class="n">mapfile</span><span class="o">&gt;</span> <span class="o">--</span><span class="n">save</span><span class="o">-</span><span class="n">stac</span>
+</pre></div>
+</div>
+<p>Each dataset will produce a corresponding <code class="docutils literal notranslate"><span class="pre">&lt;dataset-id&gt;.json</span></code> file containing the complete STAC item that would be (or was) published to the STAC API.</p>
+</section>
+<section id="dataset-size-considerations">
+<h2>Dataset Size Considerations<a class="headerlink" href="#dataset-size-considerations" title="Link to this heading"></a></h2>
+<p>When publishing datasets, be aware of the following size limitations:</p>
+<section id="maximum-recommended-file-count">
+<h3>Maximum Recommended File Count<a class="headerlink" href="#maximum-recommended-file-count" title="Link to this heading"></a></h3>
+<p>The publisher will issue a warning if a dataset contains more than <strong>1000 files</strong>. This limit is set by the <code class="docutils literal notranslate"><span class="pre">MAX_RECOMMENDED_FILE_COUNT</span></code> constant in <code class="docutils literal notranslate"><span class="pre">settings.py</span></code>.</p>
+<p><strong>Why this limit exists:</strong></p>
+<ul class="simple">
+<li><p><strong>Event payload size limits</strong>: Publishing events sent to backend systems have maximum payload size constraints. Each file in a dataset adds to the event payload.</p></li>
+<li><p><strong>Backend record size limits</strong>: Index databases and search APIs have practical limits on individual record sizes.</p></li>
+<li><p><strong>STAC item size</strong>: Each file becomes an asset in the STAC item JSON. Large numbers of assets can create unwieldy STAC items that exceed API and client size limits.</p></li>
+<li><p><strong>Performance</strong>: Large datasets with many files take longer to process, publish, and query.</p></li>
+</ul>
+<p><strong>Recommendations for large datasets:</strong></p>
+<ul class="simple">
+<li><p><strong>Use aggregation</strong>: Consider using Kerchunk, Zarr, or other aggregation formats to represent multiple files as a single virtual dataset.</p></li>
+<li><p><strong>Split datasets</strong>: Divide datasets by time periods, variables, or other logical boundaries to keep individual datasets under the recommended limit.</p></li>
+<li><p><strong>Optimize granularity</strong>: Balance between too many small datasets and too few large datasets. Datasets with 100-500 files are typically optimal for performance.</p></li>
+</ul>
+<p>The warning is informational - publishing will continue, but you may encounter issues with backend systems if the file count is significantly higher than the recommended maximum.</p>
+</section>
+</section>
+<section id="kerchunk-and-virtualizarr-aggregation-generation">
+<span id="kerchunk-generation"></span><h2>Kerchunk and VirtualiZarr Aggregation Generation<a class="headerlink" href="#kerchunk-and-virtualizarr-aggregation-generation" title="Link to this heading"></a></h2>
+<p>The <code class="docutils literal notranslate"><span class="pre">esgpublish</span></code> command can automatically generate Kerchunk or VirtualiZarr reference files during the publishing process. These aggregation files allow efficient access to NetCDF datasets without data duplication by creating virtual datasets from reference metadata.</p>
+<section id="what-are-kerchunk-and-virtualizarr">
+<h3>What are Kerchunk and VirtualiZarr?<a class="headerlink" href="#what-are-kerchunk-and-virtualizarr" title="Link to this heading"></a></h3>
+<ul class="simple">
+<li><p><strong>Kerchunk</strong>: Creates JSON reference files that map chunk locations in NetCDF files, enabling cloud-optimized access to existing NetCDF data through Zarr-compatible readers</p></li>
+<li><p><strong>VirtualiZarr</strong>: A newer approach that creates similar reference structures with improved performance and additional features</p></li>
+</ul>
+<p>Both allow you to:</p>
+<ul class="simple">
+<li><p>Access multiple NetCDF files as a single virtual dataset</p></li>
+<li><p>Enable cloud-optimized data access without data migration</p></li>
+<li><p>Reduce storage requirements (reference files are small compared to actual data)</p></li>
+<li><p>Improve performance for analysis workflows</p></li>
+</ul>
+</section>
+<section id="configuration">
+<h3>Configuration<a class="headerlink" href="#configuration" title="Link to this heading"></a></h3>
+<p>To enable automatic Kerchunk/VirtualiZarr generation, add a <code class="docutils literal notranslate"><span class="pre">kerchunk</span></code> section to your <code class="docutils literal notranslate"><span class="pre">esg.yaml</span></code> configuration file:</p>
+<div class="highlight-yaml notranslate"><div class="highlight"><pre><span></span><span class="nt">kerchunk</span><span class="p">:</span>
+<span class="w">  </span><span class="nt">generation</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">true</span><span class="w">                    </span><span class="c1"># Enable generation</span>
+<span class="w">  </span><span class="nt">backend</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;kerchunk&quot;</span><span class="w">                 </span><span class="c1"># or &quot;virtualizarr&quot;</span>
+<span class="w">  </span><span class="nt">inline_threshold</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">0</span><span class="w">                 </span><span class="c1"># Threshold for inlining small chunks (bytes)</span>
+<span class="w">  </span><span class="nt">filter_frequency</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;mon&quot;</span><span class="w">             </span><span class="c1"># Only process monthly and coarser frequencies</span>
+<span class="w">  </span><span class="nt">data_dir</span><span class="p">:</span>
+<span class="w">    </span><span class="nt">/path/to/output</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;https://example.com/kerchunk&quot;</span><span class="w">  </span><span class="c1"># Local dir: public URL</span>
+</pre></div>
+</div>
+<p><strong>Configuration Options:</strong></p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">generation</span></code> (boolean, required): Set to <code class="docutils literal notranslate"><span class="pre">true</span></code> to enable reference file generation</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">backend</span></code> (string, required): Choose <code class="docutils literal notranslate"><span class="pre">&quot;kerchunk&quot;</span></code> or <code class="docutils literal notranslate"><span class="pre">&quot;virtualizarr&quot;</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">inline_threshold</span></code> (integer, optional): Size threshold in bytes for inlining chunk data directly in the reference file (default: 0). Set to 0 to store all data as references</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">filter_frequency</span></code> (string, optional): Only generate references for datasets at or coarser than this temporal frequency. Valid values: <code class="docutils literal notranslate"><span class="pre">&quot;subhr&quot;</span></code>, <code class="docutils literal notranslate"><span class="pre">&quot;1hr&quot;</span></code>, <code class="docutils literal notranslate"><span class="pre">&quot;3hr&quot;</span></code>, <code class="docutils literal notranslate"><span class="pre">&quot;6hr&quot;</span></code>, <code class="docutils literal notranslate"><span class="pre">&quot;day&quot;</span></code>, <code class="docutils literal notranslate"><span class="pre">&quot;mon&quot;</span></code> (default), <code class="docutils literal notranslate"><span class="pre">&quot;yr&quot;</span></code>, <code class="docutils literal notranslate"><span class="pre">&quot;dec&quot;</span></code>, <code class="docutils literal notranslate"><span class="pre">&quot;fx&quot;</span></code>. If not specified, defaults to <code class="docutils literal notranslate"><span class="pre">&quot;mon&quot;</span></code> (monthly and coarser)</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">data_dir</span></code> (mapping, required): Maps local output directory to the public URL where reference files will be accessible</p>
+<ul>
+<li><p>Key: Absolute path where reference files should be written</p></li>
+<li><p>Value: Public HTTPS URL where these files will be served</p></li>
+</ul>
+</li>
+</ul>
+<p><strong>Required Configuration:</strong></p>
+<p>The following must also be set in your config file for kerchunk generation to work:</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">data_roots</span></code>: Maps local data paths to URL path components (used for constructing file URLs in references)</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">data_node</span></code>: Your data node hostname (used to build HTTPS URLs to NetCDF files)</p></li>
+</ul>
+</section>
+<section id="example-configuration">
+<h3>Example Configuration<a class="headerlink" href="#example-configuration" title="Link to this heading"></a></h3>
+<p>Complete example showing all required and optional settings:</p>
+<div class="highlight-yaml notranslate"><div class="highlight"><pre><span></span><span class="nt">data_node</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">esgf-node.example.org</span>
+<span class="nt">data_roots</span><span class="p">:</span>
+<span class="w">  </span><span class="nt">/data/archive/</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;esgf_dataroot&quot;</span><span class="w">   </span><span class="c1"># Local path prefix: URL path component</span>
+
+<span class="nt">kerchunk</span><span class="p">:</span>
+<span class="w">  </span><span class="nt">generation</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">true</span>
+<span class="w">  </span><span class="nt">backend</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;virtualizarr&quot;</span><span class="w">            </span><span class="c1"># Use VirtualiZarr</span>
+<span class="w">  </span><span class="nt">inline_threshold</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">100</span><span class="w">              </span><span class="c1"># Inline chunks &lt; 100 bytes</span>
+<span class="w">  </span><span class="nt">filter_frequency</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;day&quot;</span><span class="w">            </span><span class="c1"># Process daily and coarser</span>
+<span class="w">  </span><span class="nt">data_dir</span><span class="p">:</span>
+<span class="w">    </span><span class="nt">/data/kerchunk</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;https://esgf-node.example.org/kerchunk&quot;</span>
+</pre></div>
+</div>
+</section>
+<section id="id1">
+<h3>Usage<a class="headerlink" href="#id1" title="Link to this heading"></a></h3>
+<p>Once configured, kerchunk generation happens automatically during normal publishing:</p>
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>esgpublish<span class="w"> </span>--map<span class="w"> </span>dataset.map<span class="w"> </span>--config<span class="w"> </span>~/.esg/esg.yaml
+</pre></div>
+</div>
+<p>The publisher will:</p>
+<ol class="arabic simple">
+<li><p>Process each dataset in the mapfile</p></li>
+<li><p>Check if the dataset’s temporal frequency meets the filter criteria</p></li>
+<li><p>Generate reference files using the specified backend</p></li>
+<li><p>Save reference files to the configured <code class="docutils literal notranslate"><span class="pre">data_dir</span></code> location</p></li>
+<li><p>Include reference file URLs in the published STAC metadata as aggregation assets</p></li>
+</ol>
+<p>Output files are named: <code class="docutils literal notranslate"><span class="pre">&lt;dataset-id&gt;.v&lt;version&gt;.json.&lt;backend&gt;</span></code></p>
+</section>
+<section id="adding-pre-generated-references">
+<h3>Adding Pre-Generated References<a class="headerlink" href="#adding-pre-generated-references" title="Link to this heading"></a></h3>
+<p>If you’ve already generated reference files outside the publishing workflow, you can add them to existing datasets using <a class="reference internal" href="esgadd.html#esgdd"><span class="std std-ref">esgadd</span></a>:</p>
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>esgadd<span class="w"> </span>--dataset-id<span class="w"> </span>&lt;dataset-id&gt;<span class="w"> </span>--agg<span class="w"> </span>kerchunk<span class="w"> </span>--agg-url<span class="w"> </span>https://example.com/refs.json
+<span class="c1"># or</span>
+esgadd<span class="w"> </span>--dataset-id<span class="w"> </span>&lt;dataset-id&gt;<span class="w"> </span>--agg<span class="w"> </span>virtualizarr<span class="w"> </span>--agg-url<span class="w"> </span>https://example.com/refs.json
+</pre></div>
+</div>
+<p>For more information: <a class="reference external" href="https://fsspec.github.io/kerchunk/">Kerchunk</a>, <a class="reference external" href="https://virtualizarr.readthedocs.io/">VirtualiZarr</a>, <a class="reference external" href="https://zarr.readthedocs.io/">Zarr</a></p>
+</section>
+</section>
+<section id="archiving-info">
+<span id="arch-info"></span><h2>Archiving Info<a class="headerlink" href="#archiving-info" title="Link to this heading"></a></h2>
+<p>Dataset records (metadata) can be preserved in xml form for future use if the need arises to rebuild an index.
+(This functionality replaces the ability to reharvest THREDDS catalog that was available with the prior ESGF/publisher architecture).  XML files are created for both the dataset and every file record: one file per each record, eg. if there are <em>two</em> files for a dataset, <em>three</em> xml files are generated in total.
+There are three config file options that must be set in order to enable the archive:</p>
+<ul class="simple">
+<li><dl class="simple">
+<dt>enable_archive</dt><dd><ul>
+<li><p>Set to True to enable the feature</p></li>
+</ul>
+</dd>
+</dl>
+</li>
+<li><dl class="simple">
+<dt>archive_location</dt><dd><ul>
+<li><p>Path on local file system to build directory tree and write xml files for record archive.</p></li>
+</ul>
+</dd>
+</dl>
+</li>
+<li><dl class="simple">
+<dt>archive_depth</dt><dd><ul>
+<li><p>Controls the directory depth of subdirectories to create/use in the xml archive</p></li>
+</ul>
+</dd>
+</dl>
+</li>
+</ul>
+<p>The <code class="docutils literal notranslate"><span class="pre">esgindexpub</span></code> subcommand has the <code class="docutils literal notranslate"><span class="pre">--xml-list</span></code> option.  Supply a file containing a list of paths to xml files within the archive in order to push the recods to the index node.</p>
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="esglogin.html" class="btn btn-neutral float-left" title="esglogin" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="esgadd.html" class="btn btn-neutral float-right" title="esgadd" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2026, Sasha Ames.</p>
+  </div>
+
+  Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a>
+    provided by <a href="https://readthedocs.org">Read the Docs</a>.
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

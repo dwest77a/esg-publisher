@@ -1,1 +1,0 @@
-"""Globus Search interface classes."""

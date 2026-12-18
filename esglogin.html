@@ -1,0 +1,185 @@
+
+
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" data-content_root="./">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>esglogin &mdash; Project name not set 6.0.0a documentation</title>
+      <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=b86133f3" />
+      <link rel="stylesheet" type="text/css" href="_static/css/theme.css?v=9edc463e" />
+
+  
+      <script src="_static/jquery.js?v=5d32c60e"></script>
+      <script src="_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="_static/documentation_options.js?v=c98ff81c"></script>
+      <script src="_static/doctools.js?v=fd6eb6e6"></script>
+      <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="genindex.html" />
+    <link rel="search" title="Search" href="search.html" />
+    <link rel="next" title="esgpublish" href="esgpublish.html" />
+    <link rel="prev" title="Configuration Files" href="configuration.html" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+          
+          
+          <a href="index.html" class="icon icon-home">
+            Project name not set
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="intro.html">Publisher Introduction</a></li>
+<li class="toctree-l1"><a class="reference internal" href="whatsnew.html">Release Notes</a></li>
+<li class="toctree-l1"><a class="reference internal" href="install.html">Installation</a></li>
+<li class="toctree-l1"><a class="reference internal" href="autocurator.html">Autocurator</a></li>
+<li class="toctree-l1"><a class="reference internal" href="cmor.html">CMOR Table input</a></li>
+<li class="toctree-l1"><a class="reference internal" href="configuration.html">Configuration Files</a></li>
+<li class="toctree-l1 current"><a class="current reference internal" href="#">esglogin</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="#west-globus-auth-config-production">West / Globus Auth config (production)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#east-egi-check-in-config-production">East / EGI check-in config (production)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#command-usage">Command Usage</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="esgpublish.html">esgpublish</a></li>
+<li class="toctree-l1"><a class="reference internal" href="esgadd.html">esgadd</a></li>
+<li class="toctree-l1"><a class="reference internal" href="esgpidcitepub.html">esgpidcitepub</a></li>
+<li class="toctree-l1"><a class="reference internal" href="esgunpublish.html">esgunpublish</a></li>
+<li class="toctree-l1"><a class="reference internal" href="notebooks.html">Jupyter Notebooks</a></li>
+<li class="toctree-l1"><a class="reference internal" href="troubleshooting.html">Troubleshooting &amp; Tips</a></li>
+<li class="toctree-l1"><a class="reference internal" href="contributing.html">Contributing</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="index.html">Project name not set</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="index.html" class="icon icon-home" aria-label="Home"></a></li>
+      <li class="breadcrumb-item active">esglogin</li>
+      <li class="wy-breadcrumbs-aside">
+            <a href="_sources/esglogin.rst.txt" rel="nofollow"> View page source</a>
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="esglogin">
+<span id="id1"></span><h1>esglogin<a class="headerlink" href="#esglogin" title="Link to this heading"></a></h1>
+<p>Publishing to the ESGF STAC catalog requires login credentials from an OAuth provider.  We have two Auth domains for ESGF:  Globus (West publishing) and EGI check-in (EAST).  Please select one of the configurations below
+Paste one of the following config into your <code class="docutils literal notranslate"><span class="pre">.yaml</span></code> configuraion depending on which ESGF region you intend to publish:
+See</p>
+<section id="west-globus-auth-config-production">
+<h2>West / Globus Auth config (production)<a class="headerlink" href="#west-globus-auth-config-production" title="Link to this heading"></a></h2>
+<div class="highlight-yaml notranslate"><div class="highlight"><pre><span></span>
+</pre></div>
+</div>
+<dl>
+<dt>stac_config:</dt><dd><dl class="simple">
+<dt>stac_client:</dt><dd><p>client_id: 40ef1be1-5d35-4a69-a571-8ca8bec8f211
+redirect_uri: <a class="reference external" href="https://auth.globus.org/v2/web/auth-code">https://auth.globus.org/v2/web/auth-code</a></p>
+</dd>
+</dl>
+<p>token_storage_file: ~/.esgf-publisher.json
+stac_transaction_api:</p>
+<blockquote>
+<div><p>client_id: 66ae998e-9e67-4eea-bf9d-7d0e1eb0946f
+access_control_policy: <a class="reference external" href="https://esgf2.s3.amazonaws.com/access_control_policy.json">https://esgf2.s3.amazonaws.com/access_control_policy.json</a>
+scope_string: <a class="reference external" href="https://auth.globus.org/scopes/66ae998e-9e67-4eea-bf9d-7d0e1eb0946f/transaction">https://auth.globus.org/scopes/66ae998e-9e67-4eea-bf9d-7d0e1eb0946f/transaction</a>
+base_url: <a class="reference external" href="https://transaction.west.esgf.io">https://transaction.west.esgf.io</a></p>
+</div></blockquote>
+<p>stac_api: <a class="reference external" href="https://discovery.west.esgf.io">https://discovery.west.esgf.io</a></p>
+</dd>
+</dl>
+</section>
+<section id="east-egi-check-in-config-production">
+<h2>East / EGI check-in config (production)<a class="headerlink" href="#east-egi-check-in-config-production" title="Link to this heading"></a></h2>
+<div class="highlight-yaml notranslate"><div class="highlight"><pre><span></span>
+</pre></div>
+</div>
+<dl>
+<dt>stac_config:</dt><dd><p>token_storage_file: ~/.esgf-publisher.json
+stac_transaction_api:</p>
+<blockquote>
+<div><p>client_id: 3da9c21e-2bb9-4576-9054-af420514cb7b
+device_endpoint: <a class="reference external" href="https://aai.egi.eu/auth/realms/egi/protocol/openid-connect/auth/device">https://aai.egi.eu/auth/realms/egi/protocol/openid-connect/auth/device</a>
+token_endpoint: <a class="reference external" href="https://aai.egi.eu/auth/realms/egi/protocol/openid-connect/token">https://aai.egi.eu/auth/realms/egi/protocol/openid-connect/token</a>
+base_url: <a class="reference external" href="https://transaction.east.esgf.io">https://transaction.east.esgf.io</a></p>
+</div></blockquote>
+<p>stac_api: <a class="reference external" href="https://discovery.east.esgf.io">https://discovery.east.esgf.io</a></p>
+</dd>
+</dl>
+</section>
+<section id="command-usage">
+<h2>Command Usage<a class="headerlink" href="#command-usage" title="Link to this heading"></a></h2>
+<p><code class="docutils literal notranslate"><span class="pre">esglogin</span></code> is used with the following:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span>    <span class="n">usage</span><span class="p">:</span> <span class="n">esglogin</span> <span class="p">[</span><span class="o">-</span><span class="n">h</span><span class="p">]</span> <span class="p">[</span><span class="o">--</span><span class="n">config</span> <span class="n">CFG</span><span class="p">]</span>
+
+<span class="n">One</span><span class="o">-</span><span class="n">time</span> <span class="n">login</span> <span class="n">to</span> <span class="n">fetch</span> <span class="n">necessary</span> <span class="n">OAuth2</span> <span class="n">token</span><span class="p">,</span> <span class="n">required</span> <span class="n">to</span> <span class="n">publish</span> <span class="n">ESGF</span> <span class="n">STAC</span>
+<span class="n">Transaction</span> <span class="n">API</span><span class="o">.</span> <span class="n">Ensure</span> <span class="n">that</span> <span class="n">you</span> <span class="n">have</span> <span class="n">configured</span> <span class="n">your</span> <span class="o">.</span><span class="n">yaml</span> <span class="n">file</span> <span class="k">with</span> <span class="n">the</span>
+<span class="n">correct</span> <span class="n">API</span> <span class="n">settings</span> <span class="n">prior</span> <span class="n">to</span> <span class="n">use</span><span class="o">.</span>
+
+    <span class="n">options</span><span class="p">:</span>
+    <span class="o">-</span><span class="n">h</span><span class="p">,</span> <span class="o">--</span><span class="n">help</span>              <span class="n">show</span> <span class="n">this</span> <span class="n">help</span> <span class="n">message</span> <span class="ow">and</span> <span class="n">exit</span>
+    <span class="o">--</span><span class="n">config</span> <span class="n">CFG</span><span class="p">,</span> <span class="o">-</span><span class="n">cfg</span> <span class="n">CFG</span>  <span class="n">Path</span> <span class="n">to</span> <span class="o">.</span><span class="n">yaml</span> <span class="n">config</span> <span class="n">file</span><span class="o">.</span>
+</pre></div>
+</div>
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="configuration.html" class="btn btn-neutral float-left" title="Configuration Files" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="esgpublish.html" class="btn btn-neutral float-right" title="esgpublish" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2026, Sasha Ames.</p>
+  </div>
+
+  Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a>
+    provided by <a href="https://readthedocs.org">Read the Docs</a>.
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

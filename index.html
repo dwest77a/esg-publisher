@@ -1,0 +1,235 @@
+
+
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" data-content_root="./">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The esgcet package for ESGF Publication - 6.0.0a &mdash; Project name not set 6.0.0a documentation</title>
+      <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=b86133f3" />
+      <link rel="stylesheet" type="text/css" href="_static/css/theme.css?v=9edc463e" />
+
+  
+      <script src="_static/jquery.js?v=5d32c60e"></script>
+      <script src="_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="_static/documentation_options.js?v=c98ff81c"></script>
+      <script src="_static/doctools.js?v=fd6eb6e6"></script>
+      <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="genindex.html" />
+    <link rel="search" title="Search" href="search.html" />
+    <link rel="next" title="Publisher Introduction" href="intro.html" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+          
+          
+          <a href="#" class="icon icon-home">
+            Project name not set
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul>
+<li class="toctree-l1"><a class="reference internal" href="intro.html">Publisher Introduction</a></li>
+<li class="toctree-l1"><a class="reference internal" href="whatsnew.html">Release Notes</a></li>
+<li class="toctree-l1"><a class="reference internal" href="install.html">Installation</a></li>
+<li class="toctree-l1"><a class="reference internal" href="autocurator.html">Autocurator</a></li>
+<li class="toctree-l1"><a class="reference internal" href="cmor.html">CMOR Table input</a></li>
+<li class="toctree-l1"><a class="reference internal" href="configuration.html">Configuration Files</a></li>
+<li class="toctree-l1"><a class="reference internal" href="esglogin.html">esglogin</a></li>
+<li class="toctree-l1"><a class="reference internal" href="esgpublish.html">esgpublish</a></li>
+<li class="toctree-l1"><a class="reference internal" href="esgadd.html">esgadd</a></li>
+<li class="toctree-l1"><a class="reference internal" href="esgpidcitepub.html">esgpidcitepub</a></li>
+<li class="toctree-l1"><a class="reference internal" href="esgunpublish.html">esgunpublish</a></li>
+<li class="toctree-l1"><a class="reference internal" href="notebooks.html">Jupyter Notebooks</a></li>
+<li class="toctree-l1"><a class="reference internal" href="troubleshooting.html">Troubleshooting &amp; Tips</a></li>
+<li class="toctree-l1"><a class="reference internal" href="contributing.html">Contributing</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="#">Project name not set</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="#" class="icon icon-home" aria-label="Home"></a></li>
+      <li class="breadcrumb-item active">The esgcet package for ESGF Publication - 6.0.0a</li>
+      <li class="wy-breadcrumbs-aside">
+            <a href="_sources/index.rst.txt" rel="nofollow"> View page source</a>
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="the-esgcet-package-for-esgf-publication-version">
+<h1>The esgcet package for ESGF Publication - 6.0.0a<a class="headerlink" href="#the-esgcet-package-for-esgf-publication-version" title="Link to this heading"></a></h1>
+<p>Esgcet is a package of publisher commands for publishing to the <a class="reference external" href="https://esgf-node.ornl.gov/search">ESGF</a> search database.</p>
+<section id="tl-dr">
+<h2>TL;DR<a class="headerlink" href="#tl-dr" title="Link to this heading"></a></h2>
+<p>If you have conda or mamba on a Linux system you can install the publisher wih the following into a fresh environment, and update to the latest version (6.0.0a)::</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">conda</span> <span class="n">create</span> <span class="o">-</span><span class="n">n</span> <span class="n">esgf</span><span class="o">-</span><span class="n">pub</span>  <span class="n">pip</span>  <span class="c1"># most commom</span>
+<span class="n">conda</span> <span class="n">activate</span> <span class="n">esgf</span><span class="o">-</span><span class="n">pub</span>
+<span class="n">pip</span> <span class="n">install</span> <span class="n">esgcet</span>
+<span class="n">esgpublish</span> <span class="o">--</span><span class="n">version</span> <span class="c1">#  Ensure you have upgraded to the version above</span>
+<span class="n">esgpublish</span> <span class="c1"># will print the usage information.</span>
+</pre></div>
+</div>
+<div class="toctree-wrapper compound">
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="intro.html">Publisher Introduction</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="intro.html#what-esg-publisher-does-not-do">What esg-publisher DOES NOT do</a></li>
+<li class="toctree-l2"><a class="reference internal" href="intro.html#prerequisites">Prerequisites</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="whatsnew.html">Release Notes</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="whatsnew.html#v6-0-0">v6.0.0</a></li>
+<li class="toctree-l2"><a class="reference internal" href="whatsnew.html#v5-5-4">v5.5.4</a></li>
+<li class="toctree-l2"><a class="reference internal" href="whatsnew.html#v5-5-3">v5.5.3</a></li>
+<li class="toctree-l2"><a class="reference internal" href="whatsnew.html#v5-5-2">v5.5.2</a></li>
+<li class="toctree-l2"><a class="reference internal" href="whatsnew.html#v5-5-1">v5.5.1</a></li>
+<li class="toctree-l2"><a class="reference internal" href="whatsnew.html#v5-5-0">v5.5.0</a></li>
+<li class="toctree-l2"><a class="reference internal" href="whatsnew.html#v5-4-6">v5.4.6</a></li>
+<li class="toctree-l2"><a class="reference internal" href="whatsnew.html#v5-4-5">v5.4.5</a></li>
+<li class="toctree-l2"><a class="reference internal" href="whatsnew.html#v5-4-4">v5.4.4</a></li>
+<li class="toctree-l2"><a class="reference internal" href="whatsnew.html#v5-4-3">v5.4.3</a></li>
+<li class="toctree-l2"><a class="reference internal" href="whatsnew.html#v5-4-2">v5.4.2</a></li>
+<li class="toctree-l2"><a class="reference internal" href="whatsnew.html#v5-4-1">v5.4.1</a></li>
+<li class="toctree-l2"><a class="reference internal" href="whatsnew.html#v5-3-6">v5.3.6</a></li>
+<li class="toctree-l2"><a class="reference internal" href="whatsnew.html#v5-3-5">v5.3.5</a></li>
+<li class="toctree-l2"><a class="reference internal" href="whatsnew.html#v5-3-4-deprecated">v5.3.4 - Deprecated</a></li>
+<li class="toctree-l2"><a class="reference internal" href="whatsnew.html#v5-3-3-deprecated">v5.3.3 - Deprecated</a></li>
+<li class="toctree-l2"><a class="reference internal" href="whatsnew.html#v5-3-2">v5.3.2</a></li>
+<li class="toctree-l2"><a class="reference internal" href="whatsnew.html#v5-3-1">v5.3.1</a></li>
+<li class="toctree-l2"><a class="reference internal" href="whatsnew.html#v5-2-5">v5.2.5</a></li>
+<li class="toctree-l2"><a class="reference internal" href="whatsnew.html#v5-2-4">v5.2.4</a></li>
+<li class="toctree-l2"><a class="reference internal" href="whatsnew.html#v5-2-3">v5.2.3</a></li>
+<li class="toctree-l2"><a class="reference internal" href="whatsnew.html#v5-2-2">v5.2.2</a></li>
+<li class="toctree-l2"><a class="reference internal" href="whatsnew.html#v5-2-1">v5.2.1</a></li>
+<li class="toctree-l2"><a class="reference internal" href="whatsnew.html#v5-2-0">v5.2.0</a></li>
+<li class="toctree-l2"><a class="reference internal" href="whatsnew.html#b5-1-0-b13">b5.1.0-b13</a></li>
+<li class="toctree-l2"><a class="reference internal" href="whatsnew.html#b5-1-0-b11">b5.1.0-b11</a></li>
+<li class="toctree-l2"><a class="reference internal" href="whatsnew.html#b5-1-0-b10">b5.1.0-b10</a></li>
+<li class="toctree-l2"><a class="reference internal" href="whatsnew.html#v5-1-0-b9">v5.1.0-b9</a></li>
+<li class="toctree-l2"><a class="reference internal" href="whatsnew.html#v5-1-0-b8">v5.1.0-b8</a></li>
+<li class="toctree-l2"><a class="reference internal" href="whatsnew.html#v5-1-0-b7">v5.1.0-b7</a></li>
+<li class="toctree-l2"><a class="reference internal" href="whatsnew.html#v5-1-0-b6">v5.1.0-b6</a></li>
+<li class="toctree-l2"><a class="reference internal" href="whatsnew.html#v5-1-0-b5">v5.1.0-b5</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="install.html">Installation</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="install.html#pip-install">Pip Install</a></li>
+<li class="toctree-l2"><a class="reference internal" href="install.html#installing-esgcet-via-git">Installing esgcet via git</a></li>
+<li class="toctree-l2"><a class="reference internal" href="install.html#config-file-esg-yaml">Config File (esg.yaml)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="install.html#project-configuration">Project Configuration</a></li>
+<li class="toctree-l2"><a class="reference internal" href="install.html#run-time-args">Run Time Args</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="autocurator.html">Autocurator</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="autocurator.html#install">Install</a></li>
+<li class="toctree-l2"><a class="reference internal" href="autocurator.html#running-autocurator">Running Autocurator</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="cmor.html">CMOR Table input</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="cmor.html#clone-git-repository">Clone Git Repository</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="configuration.html">Configuration Files</a></li>
+<li class="toctree-l1"><a class="reference internal" href="esglogin.html">esglogin</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="esglogin.html#west-globus-auth-config-production">West / Globus Auth config (production)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="esglogin.html#east-egi-check-in-config-production">East / EGI check-in config (production)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="esglogin.html#command-usage">Command Usage</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="esgpublish.html">esgpublish</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="esgpublish.html#usage">Usage</a></li>
+<li class="toctree-l2"><a class="reference internal" href="esgpublish.html#fast-metadata-only-scanning">Fast Metadata-Only Scanning</a></li>
+<li class="toctree-l2"><a class="reference internal" href="esgpublish.html#dry-run-mode">Dry Run Mode</a></li>
+<li class="toctree-l2"><a class="reference internal" href="esgpublish.html#saving-stac-items">Saving STAC Items</a></li>
+<li class="toctree-l2"><a class="reference internal" href="esgpublish.html#dataset-size-considerations">Dataset Size Considerations</a></li>
+<li class="toctree-l2"><a class="reference internal" href="esgpublish.html#kerchunk-and-virtualizarr-aggregation-generation">Kerchunk and VirtualiZarr Aggregation Generation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="esgpublish.html#archiving-info">Archiving Info</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="esgadd.html">esgadd</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="esgadd.html#command-usage">Command Usage</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="esgpidcitepub.html">esgpidcitepub</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="esgpidcitepub.html#usage">Usage</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="esgunpublish.html">esgunpublish</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="esgunpublish.html#usage">Usage</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="notebooks.html">Jupyter Notebooks</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="notebooks.html#mapfile-generation-and-publishing">Mapfile Generation and Publishing</a></li>
+<li class="toctree-l2"><a class="reference internal" href="notebooks.html#unpublishing-a-list-of-datasets">Unpublishing a List of Datasets</a></li>
+<li class="toctree-l2"><a class="reference internal" href="notebooks.html#user-defined-project-configuration">User-defined Project Configuration</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="troubleshooting.html">Troubleshooting &amp; Tips</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="troubleshooting.html#known-issues">Known issues</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="contributing.html">Contributing</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="contributing.html#updates-to-this-document">Updates to this document</a></li>
+</ul>
+</li>
+</ul>
+</div>
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="intro.html" class="btn btn-neutral float-right" title="Publisher Introduction" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2026, Sasha Ames.</p>
+  </div>
+
+  Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a>
+    provided by <a href="https://readthedocs.org">Read the Docs</a>.
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

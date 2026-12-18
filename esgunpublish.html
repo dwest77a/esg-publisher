@@ -1,0 +1,176 @@
+
+
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" data-content_root="./">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>esgunpublish &mdash; Project name not set 6.0.0a documentation</title>
+      <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=b86133f3" />
+      <link rel="stylesheet" type="text/css" href="_static/css/theme.css?v=9edc463e" />
+
+  
+      <script src="_static/jquery.js?v=5d32c60e"></script>
+      <script src="_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="_static/documentation_options.js?v=c98ff81c"></script>
+      <script src="_static/doctools.js?v=fd6eb6e6"></script>
+      <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="genindex.html" />
+    <link rel="search" title="Search" href="search.html" />
+    <link rel="next" title="Jupyter Notebooks" href="notebooks.html" />
+    <link rel="prev" title="esgpidcitepub" href="esgpidcitepub.html" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+          
+          
+          <a href="index.html" class="icon icon-home">
+            Project name not set
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="intro.html">Publisher Introduction</a></li>
+<li class="toctree-l1"><a class="reference internal" href="whatsnew.html">Release Notes</a></li>
+<li class="toctree-l1"><a class="reference internal" href="install.html">Installation</a></li>
+<li class="toctree-l1"><a class="reference internal" href="autocurator.html">Autocurator</a></li>
+<li class="toctree-l1"><a class="reference internal" href="cmor.html">CMOR Table input</a></li>
+<li class="toctree-l1"><a class="reference internal" href="configuration.html">Configuration Files</a></li>
+<li class="toctree-l1"><a class="reference internal" href="esglogin.html">esglogin</a></li>
+<li class="toctree-l1"><a class="reference internal" href="esgpublish.html">esgpublish</a></li>
+<li class="toctree-l1"><a class="reference internal" href="esgadd.html">esgadd</a></li>
+<li class="toctree-l1"><a class="reference internal" href="esgpidcitepub.html">esgpidcitepub</a></li>
+<li class="toctree-l1 current"><a class="current reference internal" href="#">esgunpublish</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="#usage">Usage</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="notebooks.html">Jupyter Notebooks</a></li>
+<li class="toctree-l1"><a class="reference internal" href="troubleshooting.html">Troubleshooting &amp; Tips</a></li>
+<li class="toctree-l1"><a class="reference internal" href="contributing.html">Contributing</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="index.html">Project name not set</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="index.html" class="icon icon-home" aria-label="Home"></a></li>
+      <li class="breadcrumb-item active">esgunpublish</li>
+      <li class="wy-breadcrumbs-aside">
+            <a href="_sources/esgunpublish.rst.txt" rel="nofollow"> View page source</a>
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="esgunpublish">
+<h1>esgunpublish<a class="headerlink" href="#esgunpublish" title="Link to this heading"></a></h1>
+<p>The <code class="docutils literal notranslate"><span class="pre">esgunpublish</span></code> command retracts, or, upon specification, deletes a specified dataset(s). The output of this command is either a success or failure message
+accompanied with the id of the dataset that was retracted.  Exercise caution when deleting datasets as, if replicas have been made or if you will be republishing,
+you should retract rather than delete outright.  There are three input methods for specifying input dataset(s).</p>
+<section id="usage">
+<h2>Usage<a class="headerlink" href="#usage" title="Link to this heading"></a></h2>
+<p>For a single dataset <code class="docutils literal notranslate"><span class="pre">esgunpublish</span></code> is used with the following syntax:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">esgunpublish</span> <span class="o">--</span><span class="n">dset</span><span class="o">-</span><span class="nb">id</span> <span class="o">&lt;</span><span class="n">dataset_id</span><span class="o">&gt;</span>
+</pre></div>
+</div>
+<p>The <code class="docutils literal notranslate"><span class="pre">&lt;dataset_id&gt;</span></code> can be either the <code class="docutils literal notranslate"><span class="pre">instance_id</span></code> or the full <code class="docutils literal notranslate"><span class="pre">dataset_id</span></code> corresponding to the dataset. If <code class="docutils literal notranslate"><span class="pre">instance_id</span></code> is used, the program will use
+the <code class="docutils literal notranslate"><span class="pre">data-node</span></code> option, from CLI or config file, to create the full <code class="docutils literal notranslate"><span class="pre">dataset_id</span></code>.</p>
+<p>For multiple datasets there are two additional options.  <strong>Option 1:</strong> use a list in a text file with <code class="docutils literal notranslate"><span class="pre">--use-list</span></code>.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">esgunpublish</span> <span class="o">--</span><span class="n">use</span><span class="o">-</span><span class="nb">list</span> <span class="o">/</span><span class="n">path</span><span class="o">/</span><span class="n">to</span><span class="o">/</span><span class="n">textfile</span>
+</pre></div>
+</div>
+<p><strong>Option 2:</strong> Specify the mapfile or a path to a directory containing mapfile(s).  A datanode must be specified as mapfiles don’t contain the datanode in the dataset id:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">esgunpublish</span> <span class="o">--</span><span class="nb">map</span> <span class="o">/</span><span class="n">path</span><span class="o">/</span><span class="n">to</span><span class="o">/</span><span class="n">mapfiles</span>
+</pre></div>
+</div>
+<p><code class="docutils literal notranslate"><span class="pre">esgunpublish</span></code> supports the following command line arguments:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">usage</span><span class="p">:</span> <span class="n">esgunpublish</span> <span class="p">[</span><span class="o">-</span><span class="n">h</span><span class="p">]</span> <span class="p">[</span><span class="o">--</span><span class="n">index</span><span class="o">-</span><span class="n">node</span> <span class="n">INDEX_NODE</span><span class="p">]</span> <span class="p">[</span><span class="o">--</span><span class="n">data</span><span class="o">-</span><span class="n">node</span> <span class="n">DATA_NODE</span><span class="p">]</span>
+                    <span class="p">[</span><span class="o">--</span><span class="n">certificate</span> <span class="n">CERT</span><span class="p">]</span> <span class="p">[</span><span class="o">--</span><span class="n">delete</span><span class="p">]</span> <span class="p">[</span><span class="o">--</span><span class="n">dset</span><span class="o">-</span><span class="nb">id</span> <span class="n">DSET_ID</span><span class="p">]</span>
+                    <span class="p">[</span><span class="o">--</span><span class="nb">map</span> <span class="n">MAP</span> <span class="p">[</span><span class="n">MAP</span> <span class="o">...</span><span class="p">]]</span> <span class="p">[</span><span class="o">--</span><span class="n">use</span><span class="o">-</span><span class="nb">list</span> <span class="n">DSET_LIST</span><span class="p">]</span> <span class="p">[</span><span class="o">--</span><span class="n">ini</span> <span class="n">CFG</span><span class="p">]</span>
+                    <span class="p">[</span><span class="o">--</span><span class="n">version</span><span class="p">]</span> <span class="p">[</span><span class="o">--</span><span class="n">no</span><span class="o">-</span><span class="n">auth</span><span class="p">]</span> <span class="p">[</span><span class="o">--</span><span class="n">silent</span><span class="p">]</span> <span class="p">[</span><span class="o">--</span><span class="n">verbose</span><span class="p">]</span>
+
+<span class="n">Unpublish</span> <span class="n">data</span> <span class="n">sets</span> <span class="kn">from</span><span class="w"> </span><span class="nn">ESGF</span> <span class="n">databases</span><span class="o">.</span>
+
+<span class="n">optional</span> <span class="n">arguments</span><span class="p">:</span>
+    <span class="o">-</span><span class="n">h</span><span class="p">,</span> <span class="o">--</span><span class="n">help</span>            <span class="n">show</span> <span class="n">this</span> <span class="n">help</span> <span class="n">message</span> <span class="ow">and</span> <span class="n">exit</span>
+    <span class="o">--</span><span class="n">index</span><span class="o">-</span><span class="n">node</span> <span class="n">INDEX_NODE</span>
+                            <span class="n">Specify</span> <span class="n">index</span> <span class="n">node</span><span class="o">.</span>
+    <span class="o">--</span><span class="n">data</span><span class="o">-</span><span class="n">node</span> <span class="n">DATA_NODE</span>
+                            <span class="n">Specify</span> <span class="n">data</span> <span class="n">node</span><span class="o">.</span>
+    <span class="o">--</span><span class="n">certificate</span> <span class="n">CERT</span><span class="p">,</span> <span class="o">-</span><span class="n">c</span> <span class="n">CERT</span>
+                            <span class="n">Use</span> <span class="n">the</span> <span class="n">following</span> <span class="n">certificate</span> <span class="n">file</span> <span class="ow">in</span> <span class="o">.</span><span class="n">pem</span> <span class="n">form</span> <span class="k">for</span>
+                            <span class="n">unpublishing</span> <span class="p">(</span><span class="n">use</span> <span class="n">a</span> <span class="n">myproxy</span> <span class="n">login</span> <span class="n">to</span> <span class="n">generate</span><span class="p">)</span><span class="o">.</span>
+    <span class="o">--</span><span class="n">delete</span>              <span class="n">Specify</span> <span class="n">deletion</span> <span class="n">of</span> <span class="n">dataset</span> <span class="p">(</span><span class="n">default</span> <span class="ow">is</span> <span class="n">retraction</span><span class="p">)</span><span class="o">.</span>
+    <span class="o">--</span><span class="n">dset</span><span class="o">-</span><span class="nb">id</span> <span class="n">DSET_ID</span>     <span class="n">Dataset</span> <span class="n">ID</span> <span class="k">for</span> <span class="n">dataset</span> <span class="n">to</span> <span class="n">be</span> <span class="n">retracted</span> <span class="ow">or</span> <span class="n">deleted</span><span class="o">.</span>
+    <span class="o">--</span><span class="n">config</span> <span class="n">CFG</span><span class="p">,</span> <span class="o">-</span><span class="n">cfg</span> <span class="n">CFG</span>     <span class="n">Path</span> <span class="n">to</span> <span class="n">config</span> <span class="n">file</span><span class="o">.</span>
+    <span class="o">--</span><span class="nb">map</span> <span class="n">MAP</span> <span class="p">[</span><span class="n">MAP</span> <span class="o">...</span><span class="p">]</span>   <span class="n">Path</span><span class="p">(</span><span class="n">s</span><span class="p">)</span> <span class="n">to</span> <span class="n">a</span> <span class="n">mapfile</span> <span class="ow">or</span> <span class="n">directory</span><span class="p">(</span><span class="n">s</span><span class="p">)</span> <span class="n">containing</span>
+                            <span class="n">mapfiles</span><span class="o">.</span>
+    <span class="o">--</span><span class="n">use</span><span class="o">-</span><span class="nb">list</span> <span class="n">DSET_LIST</span>  <span class="n">Path</span> <span class="n">to</span> <span class="n">a</span> <span class="n">file</span> <span class="n">containing</span> <span class="nb">list</span> <span class="n">of</span> <span class="n">dataset_ids</span><span class="o">.</span>
+    <span class="o">--</span><span class="n">version</span>             <span class="n">Print</span> <span class="n">the</span> <span class="n">version</span> <span class="ow">and</span> <span class="n">exit</span>
+    <span class="o">--</span><span class="n">no</span><span class="o">-</span><span class="n">auth</span>             <span class="n">Run</span> <span class="n">publisher</span> <span class="n">without</span> <span class="n">certificate</span><span class="p">,</span> <span class="n">only</span> <span class="n">works</span> <span class="n">on</span>
+                            <span class="n">certain</span> <span class="n">index</span> <span class="n">nodes</span><span class="o">.</span>
+    <span class="o">--</span><span class="n">silent</span>              <span class="n">Enable</span> <span class="n">silent</span> <span class="n">mode</span><span class="o">.</span>
+    <span class="o">--</span><span class="n">verbose</span>             <span class="n">Enable</span> <span class="n">verbose</span> <span class="n">mode</span><span class="o">.</span>
+</pre></div>
+</div>
+<p>You can see this message above by running <code class="docutils literal notranslate"><span class="pre">esgunpublish</span> <span class="pre">-h</span></code>. For the <code class="docutils literal notranslate"><span class="pre">--ini,</span> <span class="pre">-i</span></code> option, the path may be relative but it must point to the file, not to the directory
+in which the config file is.</p>
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="esgpidcitepub.html" class="btn btn-neutral float-left" title="esgpidcitepub" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="notebooks.html" class="btn btn-neutral float-right" title="Jupyter Notebooks" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2026, Sasha Ames.</p>
+  </div>
+
+  Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a>
+    provided by <a href="https://readthedocs.org">Read the Docs</a>.
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

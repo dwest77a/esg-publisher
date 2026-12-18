@@ -1,0 +1,159 @@
+
+
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" data-content_root="./">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Autocurator &mdash; Project name not set 6.0.0a documentation</title>
+      <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=b86133f3" />
+      <link rel="stylesheet" type="text/css" href="_static/css/theme.css?v=9edc463e" />
+
+  
+      <script src="_static/jquery.js?v=5d32c60e"></script>
+      <script src="_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="_static/documentation_options.js?v=c98ff81c"></script>
+      <script src="_static/doctools.js?v=fd6eb6e6"></script>
+      <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="genindex.html" />
+    <link rel="search" title="Search" href="search.html" />
+    <link rel="next" title="CMOR Table input" href="cmor.html" />
+    <link rel="prev" title="Installation" href="install.html" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+          
+          
+          <a href="index.html" class="icon icon-home">
+            Project name not set
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="intro.html">Publisher Introduction</a></li>
+<li class="toctree-l1"><a class="reference internal" href="whatsnew.html">Release Notes</a></li>
+<li class="toctree-l1"><a class="reference internal" href="install.html">Installation</a></li>
+<li class="toctree-l1 current"><a class="current reference internal" href="#">Autocurator</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="#install">Install</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#running-autocurator">Running Autocurator</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="cmor.html">CMOR Table input</a></li>
+<li class="toctree-l1"><a class="reference internal" href="configuration.html">Configuration Files</a></li>
+<li class="toctree-l1"><a class="reference internal" href="esglogin.html">esglogin</a></li>
+<li class="toctree-l1"><a class="reference internal" href="esgpublish.html">esgpublish</a></li>
+<li class="toctree-l1"><a class="reference internal" href="esgadd.html">esgadd</a></li>
+<li class="toctree-l1"><a class="reference internal" href="esgpidcitepub.html">esgpidcitepub</a></li>
+<li class="toctree-l1"><a class="reference internal" href="esgunpublish.html">esgunpublish</a></li>
+<li class="toctree-l1"><a class="reference internal" href="notebooks.html">Jupyter Notebooks</a></li>
+<li class="toctree-l1"><a class="reference internal" href="troubleshooting.html">Troubleshooting &amp; Tips</a></li>
+<li class="toctree-l1"><a class="reference internal" href="contributing.html">Contributing</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="index.html">Project name not set</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="index.html" class="icon icon-home" aria-label="Home"></a></li>
+      <li class="breadcrumb-item active">Autocurator</li>
+      <li class="wy-breadcrumbs-aside">
+            <a href="_sources/autocurator.rst.txt" rel="nofollow"> View page source</a>
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="autocurator">
+<h1>Autocurator<a class="headerlink" href="#autocurator" title="Link to this heading"></a></h1>
+<p><code class="docutils literal notranslate"><span class="pre">Autocurator</span></code> is an optional tool for scanning data. In some test cases it has shown to be faster than the Python-centric approach of using <code class="docutils literal notranslate"><span class="pre">Xarray</span></code>.
+In the default workflow <code class="docutils literal notranslate"><span class="pre">esgpublish</span></code> uses a subprocess to call the executable over each input file then open its output in <code class="docutils literal notranslate"><span class="pre">.json</span></code> format.
+Additional it can be called in custom workflows using the individual CLI publishing modules.</p>
+<section id="install">
+<h2>Install<a class="headerlink" href="#install" title="Link to this heading"></a></h2>
+<p>If you do not wish to install autocurator via conda, the option also exists to clone and install it from git:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">git</span> <span class="n">clone</span> <span class="n">http</span><span class="p">:</span><span class="o">//</span><span class="n">github</span><span class="o">.</span><span class="n">com</span><span class="o">/</span><span class="n">sashakames</span><span class="o">/</span><span class="n">autocurator</span><span class="o">.</span><span class="n">git</span>
+<span class="n">cd</span> <span class="n">autocurator</span>
+<span class="n">make</span>
+</pre></div>
+</div>
+<p>After running this, there should be an autocurator executable saved as <code class="docutils literal notranslate"><span class="pre">.../autocurator/bin/autocurator</span></code>.
+You will need to update the config if you choose to do this with the correct path to the autocurator folder, as the default is just the <code class="docutils literal notranslate"><span class="pre">autocurator</span></code> command.</p>
+</section>
+<section id="running-autocurator">
+<h2>Running Autocurator<a class="headerlink" href="#running-autocurator" title="Link to this heading"></a></h2>
+<p>Before running <code class="docutils literal notranslate"><span class="pre">autocurator</span></code> (if you are not using the conda installed version) you must first run the following command:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span>export LD_LIBRARY_PATH=$CONDA_PREFIX/lib
+</pre></div>
+</div>
+<p>This command helps autocurator locate and open shared libraries within the current conda environment. It will not work if this is not run.
+This also goes for running the <code class="docutils literal notranslate"><span class="pre">esgpublish</span></code> command if, in your config, you have listed a direct path instead of simply the autocurator command.</p>
+<p>If you want to run <code class="docutils literal notranslate"><span class="pre">autocurator</span></code> as a stand alone, use the following format:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">bash</span> <span class="n">autocurator</span><span class="o">.</span><span class="n">sh</span> <span class="o">&lt;</span><span class="n">path</span> <span class="n">to</span> <span class="n">autocurator</span> <span class="n">executable</span><span class="o">&gt;</span> <span class="o">&lt;</span><span class="n">full</span> <span class="n">mapfile</span> <span class="n">path</span><span class="o">&gt;</span> <span class="o">&lt;</span><span class="n">scan</span> <span class="n">file</span> <span class="n">name</span> <span class="p">(</span><span class="n">output</span> <span class="n">file</span><span class="p">)</span><span class="o">&gt;</span>
+</pre></div>
+</div>
+<p>The executable itself can also be run like so:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="nb">bin</span><span class="o">/</span><span class="n">autocurator</span> <span class="o">--</span><span class="n">out_pretty</span> <span class="o">--</span><span class="n">out_json</span> <span class="o">&lt;</span><span class="n">scan</span> <span class="n">file</span> <span class="n">name</span><span class="o">&gt;</span> <span class="o">--</span><span class="n">files</span> <span class="o">&lt;</span><span class="n">dataset</span> <span class="n">directory</span><span class="o">&gt;</span>
+</pre></div>
+</div>
+<p>However, this mode is sometimes difficult as specifying multiple files requires using a <code class="docutils literal notranslate"><span class="pre">dir/*.nc</span></code> format which sometimes causes issues.
+Overall, we recommend using the script above as it cleans up a few things. You can also use the conda install as above, but the path/command will just be “autocurator”.
+Once you have your scan file, you can use that to run <code class="docutils literal notranslate"><span class="pre">esgmkpubrec</span></code> (see that page for more info).</p>
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="install.html" class="btn btn-neutral float-left" title="Installation" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="cmor.html" class="btn btn-neutral float-right" title="CMOR Table input" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2026, Sasha Ames.</p>
+  </div>
+
+  Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a>
+    provided by <a href="https://readthedocs.org">Read the Docs</a>.
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

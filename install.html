@@ -1,0 +1,409 @@
+
+
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" data-content_root="./">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Installation &mdash; Project name not set 6.0.0a documentation</title>
+      <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=b86133f3" />
+      <link rel="stylesheet" type="text/css" href="_static/css/theme.css?v=9edc463e" />
+
+  
+      <script src="_static/jquery.js?v=5d32c60e"></script>
+      <script src="_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="_static/documentation_options.js?v=c98ff81c"></script>
+      <script src="_static/doctools.js?v=fd6eb6e6"></script>
+      <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="genindex.html" />
+    <link rel="search" title="Search" href="search.html" />
+    <link rel="next" title="Autocurator" href="autocurator.html" />
+    <link rel="prev" title="Release Notes" href="whatsnew.html" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+          
+          
+          <a href="index.html" class="icon icon-home">
+            Project name not set
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="intro.html">Publisher Introduction</a></li>
+<li class="toctree-l1"><a class="reference internal" href="whatsnew.html">Release Notes</a></li>
+<li class="toctree-l1 current"><a class="current reference internal" href="#">Installation</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="#pip-install">Pip Install</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#installing-esgcet-via-git">Installing esgcet via git</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#config-file-esg-yaml">Config File (esg.yaml)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#project-configuration">Project Configuration</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#example-config">Example Config</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="#run-time-args">Run Time Args</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="autocurator.html">Autocurator</a></li>
+<li class="toctree-l1"><a class="reference internal" href="cmor.html">CMOR Table input</a></li>
+<li class="toctree-l1"><a class="reference internal" href="configuration.html">Configuration Files</a></li>
+<li class="toctree-l1"><a class="reference internal" href="esglogin.html">esglogin</a></li>
+<li class="toctree-l1"><a class="reference internal" href="esgpublish.html">esgpublish</a></li>
+<li class="toctree-l1"><a class="reference internal" href="esgadd.html">esgadd</a></li>
+<li class="toctree-l1"><a class="reference internal" href="esgpidcitepub.html">esgpidcitepub</a></li>
+<li class="toctree-l1"><a class="reference internal" href="esgunpublish.html">esgunpublish</a></li>
+<li class="toctree-l1"><a class="reference internal" href="notebooks.html">Jupyter Notebooks</a></li>
+<li class="toctree-l1"><a class="reference internal" href="troubleshooting.html">Troubleshooting &amp; Tips</a></li>
+<li class="toctree-l1"><a class="reference internal" href="contributing.html">Contributing</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="index.html">Project name not set</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="index.html" class="icon icon-home" aria-label="Home"></a></li>
+      <li class="breadcrumb-item active">Installation</li>
+      <li class="wy-breadcrumbs-aside">
+            <a href="_sources/install.rst.txt" rel="nofollow"> View page source</a>
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="installation">
+<h1>Installation<a class="headerlink" href="#installation" title="Link to this heading"></a></h1>
+<p>We recommend creating a <code class="docutils literal notranslate"><span class="pre">conda</span></code> / <code class="docutils literal notranslate"><span class="pre">mamba(forge)</span></code> environment or <code class="docutils literal notranslate"><span class="pre">venv</span></code> for running the esg publisher.</p>
+<section id="pip-install">
+<h2>Pip Install<a class="headerlink" href="#pip-install" title="Link to this heading"></a></h2>
+<p>Use the following command to install <code class="docutils literal notranslate"><span class="pre">esgcet</span></code> into a previously created conda environment:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">conda</span> <span class="n">activate</span> <span class="n">esgf</span><span class="o">-</span><span class="n">pub</span> <span class="c1"># or source /path/to/venv/bin/activate</span>
+<span class="n">pip</span> <span class="n">install</span> <span class="n">esgcet</span> <span class="c1"># add --upgrade if existing install</span>
+<span class="n">esgpublish</span> <span class="o">--</span><span class="n">version</span> <span class="c1">#  Ensure you have installed/upgraded to latest version</span>
+</pre></div>
+</div>
+<p>All publisher requirements are installed via <code class="docutils literal notranslate"><span class="pre">pip</span></code> except for the CMOR tables (see below).</p>
+</section>
+<section id="installing-esgcet-via-git">
+<h2>Installing esgcet via git<a class="headerlink" href="#installing-esgcet-via-git" title="Link to this heading"></a></h2>
+<p>To install esgcet by cloning our github repository (useful if you want to modiy the software): first, you should ensure you have a suitable python in your environment, and then run:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">git</span> <span class="n">clone</span> <span class="n">http</span><span class="p">:</span><span class="o">//</span><span class="n">github</span><span class="o">.</span><span class="n">com</span><span class="o">/</span><span class="n">ESGF</span><span class="o">/</span><span class="n">esg</span><span class="o">-</span><span class="n">publisher</span><span class="o">.</span><span class="n">git</span>
+<span class="n">cd</span> <span class="n">esg</span><span class="o">-</span><span class="n">publisher</span>
+<span class="n">pip</span> <span class="n">install</span> <span class="o">-</span><span class="n">e</span> <span class="o">.</span>  <span class="c1"># You can modify the source in place</span>
+<span class="n">esgpublish</span> <span class="o">--</span><span class="n">version</span>  <span class="c1"># Confirm that target version has been installed (defined in pyproject.toml)</span>
+</pre></div>
+</div>
+<p>Now you will be able to call all commands in this package from any directory.</p>
+</section>
+<section id="config-file-esg-yaml">
+<h2>Config File (esg.yaml)<a class="headerlink" href="#config-file-esg-yaml" title="Link to this heading"></a></h2>
+<dl>
+<dt>Starting with <code class="docutils literal notranslate"><span class="pre">v5.2.0</span></code> the ESGF Publisher uses a .yaml file for configuration.  Download a copy of the default config file <code class="docutils literal notranslate"><span class="pre">esg.yaml</span></code> to the default directory,</dt><dd><p>or see below regarding migrating a previous config</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span>wget https://raw.githubusercontent.com/ESGF/esg-publisher/main/src/python/esg.yaml
+mkdir $HOME/.esg
+cp esg.yaml $HOME/.esg
+</pre></div>
+</div>
+</dd>
+</dl>
+<p>The <code class="docutils literal notranslate"><span class="pre">--config</span></code> command-line argument lets you set a configuration file of your choosing other than the default location.</p>
+<p>The priority order for configuration file selection is:</p>
+<blockquote>
+<div><ol class="arabic simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">--config</span></code> command-line argument (highest priority)</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">ESG_CONFIG_FILE</span></code> environment variable</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$HOME/.esg/esg.yaml</span></code> (default location)</p></li>
+</ol>
+</div></blockquote>
+<p>The config file will contain the following settings, most required settings are also available as command line arguments:</p>
+<blockquote>
+<div><ul class="simple">
+<li><dl class="simple">
+<dt>data_node</dt><dd><ul>
+<li><p>Required. This is the ESGF node (Fully-Qualified Domain Name) at which the data is stored that you are publishing. It will be concatenated with the dataset_id (instance_id) to form the full id for your dataset.</p></li>
+</ul>
+</dd>
+</dl>
+</li>
+<li><dl class="simple">
+<dt>cmor_path</dt><dd><ul>
+<li><p>Required for CMIP6 (and cloned) Projects (eg CMIP6Plus). This is a full absolute path to a directory containing CMOR tables, used by the publisher to verify specific registrations of CMIP data with WCRP, eg. the <code class="docutils literal notranslate"><span class="pre">source_id</span></code> and <code class="docutils literal notranslate"><span class="pre">experiment_id</span></code>. Example: /usr/local/cmip&lt;X&gt;-cmor-tables/Tables  This is either the cmor tables repo cloned from github or prepared using the <code class="docutils literal notranslate"><span class="pre">esgfetctables</span></code> tool part of <code class="docutils literal notranslate"><span class="pre">esgf-prepare</span></code>. &lt;X&gt; is the CMIP-era of tables to check specific to the publish</p></li>
+</ul>
+</dd>
+</dl>
+</li>
+<li><dl class="simple">
+<dt>autoc_path</dt><dd><ul>
+<li><p>Optional. This is the path for the autocurator executable.  The default assumes that you have installed it via conda. If you have not installed it via conda, please replace with a file path to your installed binary.  If set to <code class="docutils literal notranslate"><span class="pre">none</span></code> or removed, the publisher will default to scanning data using XArrary.</p></li>
+</ul>
+</dd>
+</dl>
+</li>
+<li><dl class="simple">
+<dt>data_roots</dt><dd><ul>
+<li><p>Required. These are paths where you place your project data for publication, typically within mounted large storage systems, on the local server where running the publisher.  Each entry maps the path to a logical subdirectory within a data url on the datanode.  Please note two configurations (1) these may be different from the data node mounts –or– (2) may also appear in data node setup within <code class="docutils literal notranslate"><span class="pre">esgf-docker</span></code> configuations (Ansible playbooks or Helm charts) if the local publishing node uses the same mounts. Contact your node/site administrator for more info.</p></li>
+</ul>
+</dd>
+</dl>
+</li>
+<li><dl class="simple">
+<dt>mountpoint_map</dt><dd><ul>
+<li><p>Optional. Must be in yaml dictionary format.  Specifies an additonal mapping for the data root mounts that appear in the input mapfiles to the mounted data root on the host running the publisher, in the event mapfile generation occurred on a different host where the data resided at a different mountpoint. Changes specified “aliased” roots in mapfile to actual file roots like so: /source/path/in/mapfiles: “/actual/path/to/data”</p></li>
+</ul>
+</dd>
+</dl>
+</li>
+<li><dl class="simple">
+<dt>cert</dt><dd><ul>
+<li><p>Optional. This is the full path to the certificate file used for publishing if publishing to a legacy <code class="docutils literal notranslate"><span class="pre">esg-search</span></code> site requiring authorization.</p></li>
+</ul>
+</dd>
+</dl>
+</li>
+<li><dl class="simple">
+<dt>test</dt><dd><ul>
+<li><p>Optional. This can be set to True or False, and it will run the esgfpid service in test mode. Default assumes False. Override if you are not doing production publishing.</p></li>
+</ul>
+</dd>
+</dl>
+</li>
+<li><dl class="simple">
+<dt>project</dt><dd><ul>
+<li><p>Optional. ESGF project to which your data belongs. Default will be parsed from the mapfile name.</p></li>
+</ul>
+</dd>
+</dl>
+</li>
+<li><dl class="simple">
+<dt>non_netcdf</dt><dd><ul>
+<li><p>Optional. Enable or disable publication settings for non NetCDF data, default assumes False.</p></li>
+</ul>
+</dd>
+</dl>
+</li>
+<li><dl class="simple">
+<dt>set_replica</dt><dd><ul>
+<li><p>Optional. Enable or disable replica publication settings, for sites that publish replica data. Default assumes False, or replica publication off (original data publication).</p></li>
+</ul>
+</dd>
+</dl>
+</li>
+<li><dl class="simple">
+<dt>globus_uuid</dt><dd><ul>
+<li><p>Optional. Specify the UUID for your site Globus endpoint as configured in the Globus webapp.  This value should refer to a public/open shared Collection as created by the Endpoint administrator.  Default leaves out Globus URL from dataset metadata.</p></li>
+</ul>
+</dd>
+</dl>
+</li>
+<li><dl class="simple">
+<dt>user_project_config</dt><dd><ul>
+<li><p>Optional. If using a self-defined project compatible with our generic publisher, put DRS and CONST_ATTR in a dictionary designated by project.</p></li>
+</ul>
+</dd>
+</dl>
+</li>
+<li><dl class="simple">
+<dt>silent</dt><dd><ul>
+<li><p>Optional. Enable or disable silent mode, which suppresses all INFO logging messages.  Errors and messages from sub-modules are not suppressed. Default is False, silent mode disabled.</p></li>
+</ul>
+</dd>
+</dl>
+</li>
+<li><dl class="simple">
+<dt>verbose</dt><dd><ul>
+<li><p>Optional. Enable or disable verbose mode, which outputs additional DEBUG logging messages. Default is False, verbose mode disabled.</p></li>
+</ul>
+</dd>
+</dl>
+</li>
+<li><dl class="simple">
+<dt>enable_archive</dt><dd><ul>
+<li><p>Optional.  Enable the writeout of dataset/file record in xml files to a local file system. (see <a class="reference internal" href="esgpublish.html#arch-info"><span class="std std-ref">Archiving Info</span></a>)</p></li>
+</ul>
+</dd>
+</dl>
+</li>
+<li><dl class="simple">
+<dt>archive_location</dt><dd><ul>
+<li><p>Optional. (Required when enable_archive = True) Path on local file system to build directory tree and write xml files for record archive.</p></li>
+</ul>
+</dd>
+</dl>
+</li>
+<li><dl class="simple">
+<dt>archive_depth</dt><dd><ul>
+<li><p>Optional. (Required when enable_archive = True) sets the directory depth of subdirectories to create/use in the xml archive. (see <a class="reference internal" href="esgpublish.html#arch-info"><span class="std std-ref">Archiving Info</span></a>)</p></li>
+</ul>
+</dd>
+</dl>
+</li>
+<li><dl class="simple">
+<dt>globus_index</dt><dd><ul>
+<li><p>Optional boolean.  Set to <strong>true</strong> if you are publishing to a ESGF2-US ESGF-1.5 Globus Search index.</p></li>
+</ul>
+</dd>
+</dl>
+</li>
+<li><dl class="simple">
+<dt>index_UUID</dt><dd><ul>
+<li><p>Optional. (Required for ESGF-1.5).  Set this value to the ESGF-1.5 index (see <a class="reference external" href="https://github.com/esgf2-us/esgf-1.5-design/blob/main/indexes.md">ESGF-1.5 Index list</a> for the listing)</p></li>
+</ul>
+</dd>
+</dl>
+</li>
+<li><dl class="simple">
+<dt>https_url</dt><dd><ul>
+<li><p>Optional. (Require for sites that don’t run a standard Nginx http server container, eg. use of Globus).  For Globus-enabled sites, this is a template in the form: <a class="reference external" href="https:/">https:/</a>/&lt;hostname&gt;.data.globus.org/{}/{}|application/netcdf|HTTPServer.  Get your &lt;hostname&gt; from your site/data node administrator.  The software will populate the <code class="docutils literal notranslate"><span class="pre">{}</span></code> fields, leave as is.</p></li>
+</ul>
+</dd>
+</dl>
+</li>
+<li><dl class="simple">
+<dt>stac_config</dt><dd><ul>
+<li><p>Required for publishing to ESGF STAC catalogs. This is a dictionary containing authentication and API configuration. See <a class="reference internal" href="esglogin.html#esglogin"><span class="std std-ref">esglogin</span></a> for more information. The <code class="docutils literal notranslate"><span class="pre">stac_api</span></code> URL within this config specifies the STAC Discovery API endpoint.</p></li>
+</ul>
+</dd>
+</dl>
+</li>
+<li><dl class="simple">
+<dt>skipxr</dt><dd><ul>
+<li><p>Optional boolean. Set to <strong>true</strong> to enable fast, metadata-only NetCDF4 scanning that bypasses Xarray. Useful for large datasets when only metadata is needed. Default is False. Can be overridden with <code class="docutils literal notranslate"><span class="pre">--no-xarray</span></code> CLI flag.</p></li>
+</ul>
+</dd>
+</dl>
+</li>
+<li><dl class="simple">
+<dt>dry_run</dt><dd><ul>
+<li><p>Optional boolean. Set to <strong>true</strong> to perform a dry run that scans data and generates metadata without publishing to any index APIs. Useful for testing and validation. Default is False. Can be overridden with <code class="docutils literal notranslate"><span class="pre">--dry-run</span></code> CLI flag.</p></li>
+</ul>
+</dd>
+</dl>
+</li>
+<li><dl class="simple">
+<dt>save_stac</dt><dd><ul>
+<li><p>Optional boolean. Set to <strong>true</strong> to save generated STAC items as JSON files (named <code class="docutils literal notranslate"><span class="pre">&lt;dataset-id&gt;.json</span></code>) in the current working directory. Useful for debugging and validation. Default is False. Can be overridden with <code class="docutils literal notranslate"><span class="pre">--save-stac</span></code> CLI flag.</p></li>
+</ul>
+</dd>
+</dl>
+</li>
+</ul>
+</div></blockquote>
+<p>Fill out the necessary variables, and either leave or override the optional configurations.
+Example config settings can be found in the default esg.ini config file which will be created at <code class="docutils literal notranslate"><span class="pre">$HOME/.esg/esg.yaml</span></code> when you install <code class="docutils literal notranslate"><span class="pre">esgcet</span></code>.
+Note that while the <code class="docutils literal notranslate"><span class="pre">cmor_path</span></code> variable points to a directory, other filepaths must be complete, such as <code class="docutils literal notranslate"><span class="pre">autoc_path</span></code> and <code class="docutils literal notranslate"><span class="pre">cert</span></code>. This applies to the command line arguments for these as well.
+Additionally, a <em>required</em> setting if omitted can be satisfied via inclusion as ccommand line arguments.</p>
+<p>If you have an old config file from the previous iteration of the publisher, you can use <code class="docutils literal notranslate"><span class="pre">esgmigrate</span></code> to migrate over those settings to a new config file which can be read by the current publisher.
+See that page for more info.</p>
+</section>
+<section id="project-configuration">
+<h2>Project Configuration<a class="headerlink" href="#project-configuration" title="Link to this heading"></a></h2>
+<p>You may define a custom project in several ways.  First, using the
+<code class="docutils literal notranslate"><span class="pre">user_project_config</span></code> setting, specify an alternate <em>DRS</em> and constant attribute values (<code class="docutils literal notranslate"><span class="pre">CONST_ATTR</span></code>) for your project.
+<code class="docutils literal notranslate"><span class="pre">DRS:</span></code> is followed an array with the components.
+<code class="docutils literal notranslate"><span class="pre">version</span></code> is <em>always</em> the ultimate component of the dataset and should not be listed among the DRS components.  If you wish to specify a custom set of <em>Global Atributes</em>
+you may do so using the .yaml section <code class="docutils literal notranslate"><span class="pre">GA:</span></code></p>
+<p>If your project desires to use the features of CMIP6 included extracted Global Attributes use the <code class="docutils literal notranslate"><span class="pre">cmip6_clone</span></code>
+config file property and assign to your custom project name within the <code class="docutils literal notranslate"><span class="pre">user_project_config</span></code>.  The project name must be overridden using <code class="docutils literal notranslate"><span class="pre">CONST_ATTR</span></code> <code class="docutils literal notranslate"><span class="pre">project</span> <span class="pre">setting</span></code> (see example below).  If you CMIP6 project wishes to register PIDs, you must assign a <code class="docutils literal notranslate"><span class="pre">pid_prefix</span></code> within
+config settings.</p>
+<section id="example-config">
+<h3>Example Config<a class="headerlink" href="#example-config" title="Link to this heading"></a></h3>
+<p>The following contains example <code class="docutils literal notranslate"><span class="pre">.yaml</span></code> code and configures the <em>primavera</em> project as a user-defined <cite>cloned</cite> project:</p>
+<div class="highlight-yaml notranslate"><div class="highlight"><pre><span></span><span class="c1"># If you are creating a project with CMIP6-like DRS and Global Attributes, you can use the cmip6_clone setting to specify your project as a clone of the CMIP6 project.</span>
+<span class="c1"># This will enable the CMIP6-specific checks of the publisher, which are not run for other projects.</span>
+<span class="c1"># If you are not creating a project with CMIP6-like DRS and Global Attributes, you can ignore this setting.</span>
+<span class="nt">cmip6_clone</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">primavera</span>
+<span class="c1"># cmor_path is still used in CMIP6-clone project for the CMIP6-specific checks</span>
+<span class="nt">cmor_path</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">/path/to/cmip6-cmor-tables/Tables</span>
+<span class="nt">data_node</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">esgf-fake-test.llnl.gov</span>
+<span class="nt">data_roots</span><span class="p">:</span>
+<span class="w">   </span><span class="nt">/mounted/path/to/data</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">data_in_url</span>
+<span class="w">   </span><span class="c1"># UUID example don&#39;t use actual UUID, get from your site administrator</span>
+<span class="nt">globus_uuid</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">&lt;Valid-Globus-collection-UUID&gt;</span>
+<span class="nt">set_replica</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">false</span>
+<span class="nt">silent</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">false</span>
+<span class="nt">test</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">true</span>
+<span class="nt">user_project_config</span><span class="p">:</span>
+<span class="w">   </span><span class="nt">primavera</span><span class="p">:</span>
+<span class="w">      </span><span class="nt">CONST_ATTR</span><span class="p">:</span>
+<span class="w">         </span><span class="nt">project</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">primavera</span>
+<span class="w">      </span><span class="nt">pid_prefix</span><span class="p">:</span><span class="w"> </span><span class="s">&#39;21.14100&#39;</span>
+<span class="nt">verbose</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">false</span>
+<span class="c1"># EXAMPLE stac_config for ESGF EAST (EGI check-in) Auth domain, with publication to the ESGF CEDA STAC catalog.</span>
+<span class="c1"># See :ref:`esglogin` for more information on how to configure for other Auth domains and catalogs.</span>
+<span class="nt">stac_config</span><span class="p">:</span>
+<span class="w">   </span><span class="nt">token_storage_file</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">~/.esgf2-publisher-egi.json</span>
+<span class="w">   </span><span class="nt">stac_transaction_api</span><span class="p">:</span>
+<span class="w">      </span><span class="nt">client_id</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">3da9c21e-2bb9-4576-9054-af420514cb7b</span>
+<span class="w">      </span><span class="nt">device_endpoint</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://aai.egi.eu/auth/realms/egi/protocol/openid-connect/auth/device</span>
+<span class="w">      </span><span class="nt">token_endpoint</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://aai.egi.eu/auth/realms/egi/protocol/openid-connect/token</span>
+<span class="w">      </span><span class="nt">scope</span><span class="p">:</span><span class="w"> </span><span class="s">&#39;offline_access</span><span class="nv"> </span><span class="s">entitlements&#39;</span>
+<span class="w">      </span><span class="nt">base_url</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://api.stac.esgf.ceda.ac.uk</span>
+<span class="w">   </span><span class="nt">stac_api</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://api.stac.esgf.ceda.ac.uk</span>
+<span class="nt">https_url</span><span class="p">:</span><span class="w">  </span><span class="l l-Scalar l-Scalar-Plain">https://hostname.data.globus.org/{}/{}|application/netcdf|HTTPServer</span>
+</pre></div>
+</div>
+</section>
+</section>
+<section id="run-time-args">
+<h2>Run Time Args<a class="headerlink" href="#run-time-args" title="Link to this heading"></a></h2>
+<p>If you prefer to set your configuration to publish at runtime, the <code class="docutils literal notranslate"><span class="pre">esgpublish</span></code> command has several optional command line arguments which will override options set in the config file.
+For instance, if you use the <code class="docutils literal notranslate"><span class="pre">--cmor-tables</span></code> command line argument to set the path to the cmor tables directory, that will override anything written in the config file under <code class="docutils literal notranslate"><span class="pre">cmor_path</span></code>.</p>
+<p>If you used the old (v4 or earlier) version of the publisher, you should note that the command line argument <code class="docutils literal notranslate"><span class="pre">--config</span></code> which points to your config file must be a complete path, not the directory as it was in the previous version.
+More details can be found in the <code class="docutils literal notranslate"><span class="pre">esgpublish</span></code> section.  Some settings are not available on the command line and must be placed in the config file, such as the xml “archive” utility.</p>
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="whatsnew.html" class="btn btn-neutral float-left" title="Release Notes" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="autocurator.html" class="btn btn-neutral float-right" title="Autocurator" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2026, Sasha Ames.</p>
+  </div>
+
+  Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a>
+    provided by <a href="https://readthedocs.org">Read the Docs</a>.
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

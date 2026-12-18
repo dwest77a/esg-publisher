@@ -1,0 +1,156 @@
+
+
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" data-content_root="./">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Publisher Introduction &mdash; Project name not set 6.0.0a documentation</title>
+      <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=b86133f3" />
+      <link rel="stylesheet" type="text/css" href="_static/css/theme.css?v=9edc463e" />
+
+  
+      <script src="_static/jquery.js?v=5d32c60e"></script>
+      <script src="_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="_static/documentation_options.js?v=c98ff81c"></script>
+      <script src="_static/doctools.js?v=fd6eb6e6"></script>
+      <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="genindex.html" />
+    <link rel="search" title="Search" href="search.html" />
+    <link rel="next" title="Release Notes" href="whatsnew.html" />
+    <link rel="prev" title="The esgcet package for ESGF Publication - 6.0.0a" href="index.html" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+          
+          
+          <a href="index.html" class="icon icon-home">
+            Project name not set
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul class="current">
+<li class="toctree-l1 current"><a class="current reference internal" href="#">Publisher Introduction</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="#what-esg-publisher-does-not-do">What esg-publisher DOES NOT do</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#prerequisites">Prerequisites</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="whatsnew.html">Release Notes</a></li>
+<li class="toctree-l1"><a class="reference internal" href="install.html">Installation</a></li>
+<li class="toctree-l1"><a class="reference internal" href="autocurator.html">Autocurator</a></li>
+<li class="toctree-l1"><a class="reference internal" href="cmor.html">CMOR Table input</a></li>
+<li class="toctree-l1"><a class="reference internal" href="configuration.html">Configuration Files</a></li>
+<li class="toctree-l1"><a class="reference internal" href="esglogin.html">esglogin</a></li>
+<li class="toctree-l1"><a class="reference internal" href="esgpublish.html">esgpublish</a></li>
+<li class="toctree-l1"><a class="reference internal" href="esgadd.html">esgadd</a></li>
+<li class="toctree-l1"><a class="reference internal" href="esgpidcitepub.html">esgpidcitepub</a></li>
+<li class="toctree-l1"><a class="reference internal" href="esgunpublish.html">esgunpublish</a></li>
+<li class="toctree-l1"><a class="reference internal" href="notebooks.html">Jupyter Notebooks</a></li>
+<li class="toctree-l1"><a class="reference internal" href="troubleshooting.html">Troubleshooting &amp; Tips</a></li>
+<li class="toctree-l1"><a class="reference internal" href="contributing.html">Contributing</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="index.html">Project name not set</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="index.html" class="icon icon-home" aria-label="Home"></a></li>
+      <li class="breadcrumb-item active">Publisher Introduction</li>
+      <li class="wy-breadcrumbs-aside">
+            <a href="_sources/intro.rst.txt" rel="nofollow"> View page source</a>
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="publisher-introduction">
+<h1>Publisher Introduction<a class="headerlink" href="#publisher-introduction" title="Link to this heading"></a></h1>
+<p>The <strong>esg-publisher</strong> or <code class="docutils literal notranslate"><span class="pre">esgcet</span></code> Python package contains a collection of command-line utilities to scan, manipulate and push dataset metadata to an <em>ESGF index node</em>.  The basic publication process includes several basic steps and sometimes <cite>optional</cite> steps. Publisher functionality is available via several submodles/classes in the package.</p>
+<p>The publisher software has undergone a significant change starting with v6.* of the software.  Prior versions involved storage of dataset metadata in the legacy ESGF data node PostgreSQL database and generation of <cite>THREDDS</cite> catalogs.   The actual publication to the ESGF index occured via catalog harvesting.</p>
+<p>The version 6 publisher is now integrated with the ESGF vocabulary management package <code class="docutils literal notranslate"><span class="pre">esgvoc</span></code>, significantly simplifying the configuration within this package so that minimal project-specific hardcoded links are required.</p>
+<p>Publishing to ESGF-NG now requires synchronisation and adherence to a set of Controlled Vocabularies that can then be managed by <code class="docutils literal notranslate"><span class="pre">esgvoc</span></code>. The publication process assumes the following prerequisitues:
+#. The CVs for the project being published to are up to date and will work with your data (check relevant project-specific QC plugin tools)
+#. A mapfile has been generated using <code class="docutils literal notranslate"><span class="pre">esgprep</span></code> (which is also integrated with <code class="docutils literal notranslate"><span class="pre">esgvoc</span></code> already at the latest version)
+#. The data is already exposed for remote access (archived/stored at an existing data node.)</p>
+<p>Publishing to ESGF-NG is now done simply by running the <code class="docutils literal notranslate"><span class="pre">esgpublish</span></code> command with the relevant inputs which will directly create a STAC record in the ESGF STAC index to represent your data.
+* PIDs at the item-level are automatically generated in version 6 for downstream registering
+* For supported projects, a <code class="docutils literal notranslate"><span class="pre">cite-as</span></code> link will be added later by the CMIP7 citation service (only applies to <code class="docutils literal notranslate"><span class="pre">CMIP7</span></code>, <code class="docutils literal notranslate"><span class="pre">CORDEX-CMIP6</span></code> and <code class="docutils literal notranslate"><span class="pre">CMIP6Plus</span></code> as of December 2026)</p>
+<p>For those familiar with the previous publisher, please be aware of the following distinctions between earlier versions and v6.*</p>
+<ul class="simple">
+<li><p>A Python3.12 or higher environment is required.</p></li>
+<li><p>The configuration (.yaml) file format has some subtle changes from version 5, mostly where redundant information has been removed.</p></li>
+</ul>
+<section id="what-esg-publisher-does-not-do">
+<h2>What esg-publisher DOES NOT do<a class="headerlink" href="#what-esg-publisher-does-not-do" title="Link to this heading"></a></h2>
+<p><em>Please note</em> that the ESGF publisher software in this module <em>does not</em> upload data to ESGF.
+It is meant to register dataset metadata of data hosted at a site that runs an ESGF <em>data node</em>.
+See the <a class="reference external" href="https://esgf.github.io">ESGF site</a> for more information on data nodes.
+Nor does the Python module manage a workflow of multiple datasets.  Employ other tools or techniques to manage such worklows.</p>
+</section>
+<section id="prerequisites">
+<h2>Prerequisites<a class="headerlink" href="#prerequisites" title="Link to this heading"></a></h2>
+<ul class="simple">
+<li><p>A python environment, eg. create one using <code class="docutils literal notranslate"><span class="pre">venv</span></code>, <code class="docutils literal notranslate"><span class="pre">conda</span></code> (no longer free) or miniforge/<code class="docutils literal notranslate"><span class="pre">mamba</span></code>.</p></li>
+<li><p>Mountpoint to located data on the same host OR a remote url to the data for use with the <code class="docutils literal notranslate"><span class="pre">xnetcdf</span></code> package for remote NetCDF/zarr reading (NOTE: This is not currently supported in <code class="docutils literal notranslate"><span class="pre">esgprep</span></code> which will need to be upgraded separately to handle remote files.)</p></li>
+<li><p>Basic dataset information provided via the esg mapfile format (.map).   The most popular approach is using the <a class="reference external" href="https://esgf.github.io/esgf-prepare/">esgf-prepare/esgmapfile</a> utility. (Note the above restrictions as of December 2026 with remote files.)</p></li>
+<li><p>Familiarity with your project’s requirements and ensure your data has been formatted to the project’s specifications.  For instance, if you are participating in CMIP, you have read all the relevant information provided on the <a class="reference external" href="https://wcrp_cmip.org/">CMIP website</a></p></li>
+</ul>
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="index.html" class="btn btn-neutral float-left" title="The esgcet package for ESGF Publication - 6.0.0a" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="whatsnew.html" class="btn btn-neutral float-right" title="Release Notes" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2026, Sasha Ames.</p>
+  </div>
+
+  Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a>
+    provided by <a href="https://readthedocs.org">Read the Docs</a>.
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>
